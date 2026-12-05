@@ -1,6 +1,3 @@
-## Hi there 👋
-
-
 # Hi there! I'm Wilujeng Niar Raharjanto
 
 Welcome to my GitHub profile!
@@ -23,6 +20,8 @@ I'm passionate about learning new technologies, building projects, and solving p
 - **Data Analytics:** Microsoft Excel, Google Sheets, Pandas
 
 ### Let's Connect!
+
+Email: wljgniar@gmail.com
 Feel free to explore my repositories and projects. Thanks for visiting my profile!
 <!--
 **Wilujengniar/wilujengniar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
